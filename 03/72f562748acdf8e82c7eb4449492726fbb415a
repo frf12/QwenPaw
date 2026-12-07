@@ -1,0 +1,30 @@
+plugins/memory/powercontext/backend/manager.py
+  s_e72ab08c7ef447::t_40ce393ad714ca 184-186
+plugins/memory/powercontext/README.md
+  s_e72ab08c7ef447::t_7cedcef3c3d39a 97,99-104
+plugins/memory/powercontext/README_ZH.md
+  s_e72ab08c7ef447::t_7cedcef3c3d39a 85,87-89
+plugins/memory/powercontext/tests/test_scope_recovery.py
+  s_e72ab08c7ef447::t_c474b6666b6076 318-369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0372f562748acdf8e82c7eb4449492726fbb415a",
+  "prompts": {},
+  "sessions": {
+    "s_e72ab08c7ef447": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15819-4baa-7332-b3fd-a48e30045ebb",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "rongfeng.frf <rongfeng.frf@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_40ce393ad714ca": 1,
+    "t_7cedcef3c3d39a": 1,
+    "t_c474b6666b6076": 1
+  }
+}
