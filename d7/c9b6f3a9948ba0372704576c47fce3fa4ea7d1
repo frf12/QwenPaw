@@ -1,0 +1,31 @@
+plugins/memory/powercontext/tests/test_context_artifacts_integration.py
+  s_e72ab08c7ef447::t_124feed261f9ff 188-192,348-403,405-418
+  s_e72ab08c7ef447::t_63cd7e67a494ab 404
+plugins/memory/powercontext/tests/test_server_integration.py
+  s_e72ab08c7ef447::t_124feed261f9ff 89,109-113
+plugins/memory/powercontext/README.md
+  s_e72ab08c7ef447::t_45505f3ac811d1 87,90-91,97-105,227,241-242,244,264-270
+plugins/memory/powercontext/README_ZH.md
+  s_e72ab08c7ef447::t_45505f3ac811d1 76,79-80,85-90,196,208-210,224-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d7c9b6f3a9948ba0372704576c47fce3fa4ea7d1",
+  "prompts": {},
+  "sessions": {
+    "s_e72ab08c7ef447": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15819-4baa-7332-b3fd-a48e30045ebb",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "rongfeng.frf <rongfeng.frf@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_124feed261f9ff": 23,
+    "t_45505f3ac811d1": 23,
+    "t_63cd7e67a494ab": 23
+  }
+}
